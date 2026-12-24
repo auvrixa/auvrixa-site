@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AUVRIXA — Evidence-backed AI assistance for technical support teams. From intent to verified execution.">
+  <link rel="icon" type="image/png" href="data:image/png;base64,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">
+  <title>AUVRIXA — Доказательная ИИ-помощь для технической поддержки</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --bg-elevated: #111827;
+      --bg-card: rgba(17, 24, 39, 0.72);
+      --border: rgba(148, 163, 184, 0.16);
+      --border-hover: rgba(56, 189, 248, 0.45);
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --accent-strong: #0ea5e9;
+      --radius: 16px;
+      --max-w: 980px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 20% 0%, rgba(56, 189, 248, 0.11), transparent 42%),
+        radial-gradient(circle at 85% 15%, rgba(14, 165, 233, 0.08), transparent 38%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+      background: rgba(11, 15, 23, 0.78);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.16em;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .lang-btn:hover:not(.active) {
+      color: var(--text);
+    }
+
+    main {
+      flex: 1;
+      padding: 68px 0 56px;
+    }
+
+    .hero {
+      max-width: 740px;
+      margin-bottom: 56px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 24px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 10px var(--accent);
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4.6vw, 3.15rem);
+      line-height: 1.12;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      margin-bottom: 18px;
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 1.8vw, 1.18rem);
+      color: var(--text-muted);
+      max-width: 640px;
+      margin-bottom: 28px;
+    }
+
+    .principle-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: rgba(17, 24, 39, 0.9);
+      border: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+
+    .principle-label {
+      color: var(--accent);
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+    }
+
+    .section-title {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      font-weight: 600;
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 56px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+    }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 9px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+    }
+
+    .card h2 {
+      font-size: 1.08rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .channels-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .channels-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .channel-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      background: rgba(11, 15, 23, 0.65);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: border-color 0.18s ease, background 0.18s ease, color 0.18s ease;
+    }
+
+    .channel-link:hover {
+      border-color: var(--border-hover);
+      background: rgba(56, 189, 248, 0.08);
+      color: var(--accent);
+    }
+
+    .channel-handle {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      font-weight: 400;
+    }
+
+    .channel-link:hover .channel-handle {
+      color: var(--accent);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 820px) {
+      .pillars,
+      .channels-grid {
+        grid-template-columns: 1fr;
+      }
+
+      main {
+        padding: 44px 0 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="AUVRIXA">
+        <img
+          src="data:image/jpeg;base64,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"
+          alt="AUVRIXA emblem"
+          class="brand-logo"
+        >
+        <span class="brand-name">AUVRIXA</span>
+      </a>
+
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" id="btn-ru" data-lang="ru" aria-pressed="true">RU</button>
+        <button type="button" class="lang-btn" id="btn-en" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="container">
+      <section class="hero">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span
+            data-ru="AUVRIXA Support Operator · Закрытая альфа-разработка"
+            data-en="AUVRIXA Support Operator · Private Alpha Development"
+          >AUVRIXA Support Operator · Закрытая альфа-разработка</span>
+        </div>
+
+        <h1
+          data-ru="Доказательная ИИ-помощь для команд технической поддержки"
+          data-en="Evidence-backed AI assistance for technical support teams"
+        >Доказательная ИИ-помощь для команд технической поддержки</h1>
+
+        <p
+          class="hero-sub"
+          data-ru="Система превращает обращения в структурированные рекомендации и черновики ответов с независимой проверкой фактов, ссылок и политик. Решение всегда остается за специалистом."
+          data-en="Turns support tickets into structured recommendations and draft responses with independent verification of evidence, citations, and policies. Final decisions always stay with the support specialist."
+        >Система превращает обращения в структурированные рекомендации и черновики ответов с независимой проверкой фактов, ссылок и политик. Решение всегда остается за специалистом.</p>
+
+        <div class="principle-bar">
+          <span class="principle-label" data-ru="Принцип" data-en="Principle">Принцип</span>
+          <span
+            data-ru="От намерения к проверенному исполнению"
+            data-en="From intent to verified execution"
+          >От намерения к проверенному исполнению</span>
+        </div>
+      </section>
+
+      <section aria-label="Architecture principles">
+        <p class="section-title" data-ru="Ключевые принципы" data-en="Core architecture">Ключевые принципы</p>
+        <div class="pillars">
+          <article class="card">
+            <span class="card-tag">L1–L4 VERIFIER</span>
+            <h2
+              data-ru="Независимая верификация"
+              data-en="Independent Verification"
+            >Независимая верификация</h2>
+            <p
+              data-ru="Многоуровневая проверка структуры, цитат из актуальной базы знаний, семантики и правил безопасности до допуска черновика."
+              data-en="Multi-layer checks of output structure, live knowledge base citations, semantics, and safety policies before any draft can pass."
+            >Многоуровневая проверка структуры, цитат из актуальной базы знаний, семантики и правил безопасности до допуска черновика.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">L5 HUMAN CONTROL</span>
+            <h2
+              data-ru="Контроль специалиста"
+              data-en="Human-in-the-Loop"
+            >Контроль специалиста</h2>
+            <p
+              data-ru="Без автономной отправки ответов клиентам: инженер проверяет доказательства, редактирует или отклоняет черновик вручную."
+              data-en="No autonomous replies to customers: engineers inspect the cited evidence and explicitly accept, edit, or reject every draft."
+            >Без автономной отправки ответов клиентам: инженер проверяет доказательства, редактирует или отклоняет черновик вручную.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">TENANT ISOLATION</span>
+            <h2
+              data-ru="Изоляция и аудит"
+              data-en="Isolation & Auditability"
+            >Изоляция и аудит</h2>
+            <p
+              data-ru="Строгая изоляция данных организаций на уровне базы (RLS), версионирование источников и воспроизводимый журнал каждого запуска."
+              data-en="Strict organization-level database isolation (RLS), versioned knowledge sources, and a reproducible audit trail for every run."
+            >Строгая изоляция данных организаций на уровне базы (RLS), версионирование источников и воспроизводимый журнал каждого запуска.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="channels-box" aria-label="Official channels">
+        <p class="section-title" data-ru="Официальные площадки" data-en="Official channels">Официальные площадки</p>
+        <div class="channels-grid">
+          <a class="channel-link" href="https://github.com/auvrixa" target="_blank" rel="noopener noreferrer">
+            <span>GitHub</span>
+            <span class="channel-handle">/auvrixa</span>
+          </a>
+          <a class="channel-link" href="https://t.me/auvrixa_ai" target="_blank" rel="noopener noreferrer">
+            <span>Telegram</span>
+            <span class="channel-handle">@auvrixa_ai</span>
+          </a>
+          <a class="channel-link" href="https://www.linkedin.com/company/auvrixa-ai" target="_blank" rel="noopener noreferrer">
+            <span>LinkedIn</span>
+            <span class="channel-handle">/auvrixa-ai</span>
+          </a>
+          <a class="channel-link" href="https://x.com/auvrixa" target="_blank" rel="noopener noreferrer">
+            <span>X (Twitter)</span>
+            <span class="channel-handle">@auvrixa</span>
+          </a>
+          <a class="channel-link" href="https://youtube.com/@auvrixa_ai" target="_blank" rel="noopener noreferrer">
+            <span>YouTube</span>
+            <span class="channel-handle">@auvrixa_ai</span>
+          </a>
+          <a class="channel-link" href="https://www.npmjs.com/org/auvrixa" target="_blank" rel="noopener noreferrer">
+            <span>npm</span>
+            <span class="channel-handle">@auvrixa</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 AUVRIXA · auvrixa.ru</span>
+      <span
+        data-ru="B2B Web · RU/EN · В разработке"
+        data-en="B2B Web · RU/EN · Under development"
+      >B2B Web · RU/EN · В разработке</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.lang-btn');
+      var nodes = document.querySelectorAll('[data-ru][data-en]');
+
+      function setLanguage(lang) {
+        document.documentElement.lang = lang;
+        document.title = lang === 'en'
+          ? 'AUVRIXA — Evidence-backed AI for Technical Support'
+          : 'AUVRIXA — Доказательная ИИ-помощь для технической поддержки';
+
+        nodes.forEach(function (el) {
+          el.textContent = el.getAttribute('data-' + lang);
+        });
+
+        buttons.forEach(function (btn) {
+          var isActive = btn.getAttribute('data-lang') === lang;
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+
+        try {
+          localStorage.setItem('auvrixa_lang', lang);
+        } catch (e) {
+          // Ignore storage restrictions in sandboxed environments
+        }
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLanguage(btn.getAttribute('data-lang'));
+        });
+      });
+
+      try {
+        var saved = localStorage.getItem('auvrixa_lang');
+        if (saved === 'en' || saved === 'ru') {
+          setLanguage(saved);
+        }
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+    })();
+  </script>
+</body>
+</html>
