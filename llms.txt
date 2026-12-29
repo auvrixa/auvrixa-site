@@ -1,0 +1,59 @@
+# AUVRIXA
+
+> **AUVRIXA** (Russian pronunciation: *Аврикса*) is a standalone international brand name (not an acronym) built around **Human-Centered Intelligence**: AI that works alongside humans while keeping control and final decisions with people.
+> Company tagline: "Technology that moves you forward."
+> Product tagline: "From intent to verified execution."
+
+## Current Flagship Product
+
+- **AUVRIXA Support Operator** — B2B web workspace (RU/EN) that turns incoming technical support tickets into structured recommendations and draft replies backed by independent verification against the company's live knowledge base.
+- **Core values:** Human First, Trust & Verify, Human Control (Responsibility), Progress.
+- **Status (2026-12-29):** Private alpha milestone (`v0.0.19`) tested on synthetic data. Not yet deployed as a public SaaS pilot. Open for short customer discovery interviews and live local demos with support leads.
+
+## Five Key Benefits
+
+1. **Answers strictly from your knowledge base — verifying every fact.** Upload your manuals and policies: AUVRIXA checks drafts against exact quotes and current document versions.
+2. **Admits honestly when data is missing.** Unlike typical chatbots that guess, AUVRIXA shows sources for every point and stops when documents have a gap or conflict.
+3. **Protection from leaks and accidental mistakes.** Internal notes, passwords, and unsafe links stay out of customer replies. Final text unlocks only after verification and specialist approval.
+4. **Your data stays yours.** Each company's knowledge base and tickets are isolated (PostgreSQL FORCE RLS) and never used to train external models. Can run in the cloud or locally on your server.
+5. **One strong specialist handles the workload of a department.** AUVRIXA takes care of routine triage, knowledge search, and drafting; humans review the Passport of the decision in seconds and keep quality under control.
+
+## How Verification Works (L1–L5)
+
+Deterministic pipeline controlled by application code (never by the LLM):
+`INTAKE -> ANALYZE -> RETRIEVE -> GENERATE -> VERIFY (L1–L4) -> HUMAN REVIEW (L5) -> AUDIT`
+
+- **L1 (Structure):** Validates output format, required fields, and schema.
+- **L2 (Evidence):** Checks tenant access, active permissions, document versions, and exact citations.
+- **L3 (Semantic):** Independent cross-family verifier checks claims against the original ticket, sources, and policy.
+- **L4 (Policy):** Deterministic rules block secrets, internal notes, prohibited actions, and unsafe links.
+- **L5 (Human Copy Gate):** A specialist inspects the Decision Passport and explicitly accepts, edits, or rejects a draft. Copying unlocks only after PASS + L5 approval.
+
+Verdict precedence: `BLOCKED` -> `NOT_VERIFIED` -> `NEEDS_REVIEW` -> `PASS`. Manual edits always create a new `NOT_VERIFIED` revision.
+
+## Deployment & Stack
+
+- **Web & Worker:** Next.js (App Router, modular monolith) + PostgreSQL with `pgvector` and `FORCE RLS`, portable via Docker/OCI.
+- **Models:** Model-independent AI gateway supporting local Ollama models (e.g., `qwen4:35b-a3b` generator + independent `muse-glimmer-1.5:30b` L3 judge) or optional OpenAI-compatible cloud routes.
+- **UI Languages:** Russian (RU) and English (EN).
+
+## Honest Limitations (MVP Scope)
+
+- **No autonomous sending:** MVP operates at autonomy levels 0–1 (human decides). Direct sending to customer channels (Email / Telegram / Helpdesk) is planned post-MVP strictly as **Human-Triggered Send** after PASS + L5 approval + operator click.
+- **Cross-language drafts:** Under active evaluation; cross-language replies remain on manual review.
+- **Platform vision:** AUVRIXA is evolving toward a broader Human-Centered Intelligence execution platform; Support Operator is the first live product.
+
+## Official Pages & Links
+
+- Website (RU): https://auvrixa.ru/
+- Website (EN): https://auvrixa.ru/en/
+- Email: info@auvrixa.ru (support: support@auvrixa.ru)
+- Telegram: https://t.me/auvrixa_ai
+- GitHub: https://github.com/auvrixa
+- YouTube: https://www.youtube.com/@auvrixa_ai
+- LinkedIn: https://www.linkedin.com/company/auvrixa-ai
+- X: https://x.com/auvrixa
+- npm: https://www.npmjs.com/org/auvrixa
+- Hugging Face: https://huggingface.co/auvrixa
+- VK: https://vk.ru/auvrixa
+- Product Hunt: https://www.producthunt.com/@auvrixa

@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://auvrixa.ru/sitemap.xml
+# AI / LLM summary: https://auvrixa.ru/llms.txt
