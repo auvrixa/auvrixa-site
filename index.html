@@ -139,7 +139,7 @@
           "name": "На каком этапе сейчас находится продукт?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AUVRIXA Support Operator находится на этапе приватной альфы v0.0.19 и проверяется на синтетических данных. Публичный коммерческий пилот еще не запущен; сейчас мы проводим короткие исследовательские интервью и живые локальные демо с руководителями поддержки."
+            "text": "AUVRIXA Support Operator находится на этапе приватной альфы v0.0.19 и проверяется на синтетических данных. Публичный коммерческий пилот еще не запущен; сейчас мы дорабатываем ключевые функции, проводим внутреннее тестирование и собираем обратную связь."
           }
         },
         {
@@ -168,6 +168,7 @@
         <div class="nav-links">
           <a href="#benefits">Преимущества</a>
           <a href="#how-it-works">Как работает</a>
+          <a href="#leaders">Руководителям</a>
           <a href="#compare">Сравнение</a>
           <a href="#faq">FAQ</a>
         </div>
@@ -202,7 +203,7 @@
 
         <div class="hero-actions">
           <a class="cta-primary" href="https://t.me/auvrixa_ai" target="_blank" rel="noopener noreferrer">
-            Запросить демо в Telegram →
+            Следить за обновлениями в Telegram →
           </a>
           <a class="cta-secondary" href="mailto:info@auvrixa.ru">
             Написать на info@auvrixa.ru
@@ -210,40 +211,27 @@
         </div>
       </section>
 
-      <section id="demo" aria-labelledby="demo-title">
-        <p class="section-label">Живое демо</p>
-        <h2 class="section-heading" id="demo-title">60 секунд внутри рабочего места оператора</h2>
+      <section id="overview" aria-labelledby="overview-title">
+        <p class="section-label">Принцип безопасности</p>
+        <h2 class="section-heading" id="overview-title">Проверка вместо слепого доверия чат-боту</h2>
         <p class="section-desc">
-          Показываем весь путь одной заявки: Паспорт решения, независимые щиты проверки L1–L4, блокировку копирования Copy Gate и подтверждение специалиста на шаге L5.
+          Обычный ИИ старается ответить любой ценой. AUVRIXA проверяет каждый факт по актуальной базе знаний, блокирует утечки внутренних заметок и держит ответ под замком до клика специалиста.
         </p>
 
-        <div class="video-shell">
-          <div class="video-frame">
-            <!--
-              После загрузки 60-секундного демо на YouTube (@auvrixa_ai)
-              замените блок .video-placeholder ниже на iframe:
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/YOUTUBE_VIDEO_ID"
-                title="Демо AUVRIXA Support Operator (60 секунд)"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-              </iframe>
-            -->
-            <div class="video-placeholder">
-              <span class="video-badge">YouTube · 60 сек</span>
-              <h3>Скоро здесь появится видео-демо v0.0.19</h3>
-              <p>
-                Ролик записывается на локальном демо-стенде: разбор заявки, точные цитаты из базы знаний, остановка при нехватке данных и разблокировка Copy Gate после проверки человека.
-              </p>
-              <a class="video-play-link" href="https://www.youtube.com/@auvrixa_ai" target="_blank" rel="noopener noreferrer">
-                Открыть канал @auvrixa_ai →
-              </a>
-            </div>
+        <div class="feature-split">
+          <div class="feature-media">
+            <img src="./assets/safety-compare.jpg" alt="Сравнение обычного ИИ-чат-бота с риском утечек и защищенной проверки AUVRIXA с цитатами и замком Copy Gate" width="1200" height="675" loading="eager">
           </div>
-          <div class="video-caption">
-            <span>Среда показа: синтетические данные, локальный стенд v0.0.19.</span>
-            <span>Нужен живой показ под ваш сценарий? <a href="https://t.me/auvrixa_ai" target="_blank" rel="noopener noreferrer">Напишите в Telegram</a>.</span>
+          <div class="feature-copy">
+            <h3>Видно каждый источник, каждое правило и каждую границу</h3>
+            <p>
+              Внутри карточки заявки оператор видит Паспорт решения, статус проверки и точную цитату из регламента.
+            </p>
+            <ul class="feature-bullets">
+              <li><strong>Ноль домыслов:</strong> если в базе знаний пробел или конфликт, система честно ставит статус NEEDS_REVIEW.</li>
+              <li><strong>Защита внутренних заметок:</strong> скрытые комментарии команды, пароли и лишние ссылки блокируются на уровне L4.</li>
+              <li><strong>Замок Copy Gate (L5):</strong> черновик открывается для копирования только после проверки и решения человека.</li>
+            </ul>
           </div>
         </div>
       </section>
@@ -295,6 +283,14 @@
           Последовательность шагов контролирует код приложения, а не языковая модель. Каждый черновик получает понятный статус в Паспорте решения: PASS, NEEDS_REVIEW, NOT_VERIFIED или BLOCKED.
         </p>
 
+        <div class="visual-banner">
+          <img src="./assets/pipeline-l1-l5.jpg" alt="Схема пяти уровней проверки AUVRIXA от входящей заявки через щиты L1–L4 и цитаты к подтверждению человека L5" width="1200" height="675" loading="lazy">
+          <div class="visual-caption">
+            <span>Детерминированный конвейер: порядок шагов и допуск ответа контролирует код, а не языковая модель.</span>
+            <span>Статусы: PASS · NEEDS_REVIEW · NOT_VERIFIED · BLOCKED</span>
+          </div>
+        </div>
+
         <div class="pipeline-grid">
           <article class="stage-card">
             <span class="stage-code">L1 · СТРУКТУРА</span>
@@ -325,6 +321,31 @@
             <h3>Copy Gate</h3>
             <p>Специалист принимает, правит или отклоняет черновик. Копирование открывается только после PASS и подтверждения.</p>
           </article>
+        </div>
+      </section>
+
+      <section id="leaders" aria-labelledby="leaders-title">
+        <p class="section-label">Руководителям и командам</p>
+        <h2 class="section-heading" id="leaders-title">Контроль качества, отчетность и мультиязычность RU/EN</h2>
+        <p class="section-desc">
+          AUVRIXA помогает не только ускорить первую линию, но и дает руководителю прозрачную картину работы поддержки без микроменеджмента.
+        </p>
+
+        <div class="feature-split reverse">
+          <div class="feature-media">
+            <img src="./assets/data-sovereignty.jpg" alt="Изолированные хранилища данных компаний, локальный сервер и аналитика качества поддержки для руководителей" width="1200" height="675" loading="lazy">
+          </div>
+          <div class="feature-copy">
+            <h3>Прозрачная управляемость в одном окне</h3>
+            <p>
+              Руководитель видит реальную статистику качества, находит пробелы в базе знаний и может сам за минуту закрыть сложную эскалацию.
+            </p>
+            <ul class="feature-bullets">
+              <li><strong>Отчетность и аудит:</strong> доли статусов PASS / NEEDS_REVIEW / BLOCKED, журнал действий и выгрузка в CSV без раскрытия личных почт.</li>
+              <li><strong>Мультиязычность RU/EN:</strong> двуязычный интерфейс, раздельные настройки языка заявки и ответа, точные цитаты в оригинале (кросс-языковые черновики проверяет человек).</li>
+              <li><strong>Суверенитет данных:</strong> изоляция компаний на уровне базы данных (PostgreSQL FORCE RLS) и запуск в облаке или локально на вашем сервере.</li>
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -453,7 +474,7 @@
 
           <details class="faq-item">
             <summary>На каком этапе сейчас находится продукт?</summary>
-            <p>AUVRIXA Support Operator находится на этапе приватной альфы v0.0.19 и проверяется на синтетических данных. Публичный коммерческий пилот еще не запущен; сейчас мы проводим короткие исследовательские интервью и живые локальные демо с руководителями поддержки.</p>
+            <p>AUVRIXA Support Operator находится на этапе приватной альфы v0.0.19 и проверяется на синтетических данных. Публичный коммерческий пилот еще не запущен; сейчас мы дорабатываем ключевые функции, проводим внутреннее тестирование и собираем обратную связь.</p>
           </details>
 
           <details class="faq-item">

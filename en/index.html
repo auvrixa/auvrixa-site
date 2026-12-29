@@ -139,7 +139,7 @@
           "name": "What stage is the product at right now?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AUVRIXA Support Operator is at private alpha milestone v0.0.19, tested on synthetic data. A public commercial pilot is not yet live; we are currently running short customer discovery interviews and live local demos with support leads."
+            "text": "AUVRIXA Support Operator is at private alpha milestone v0.0.19, tested on synthetic data. A public commercial pilot is not yet live; we are actively refining core workflows, running internal verification, and gathering early feedback."
           }
         },
         {
@@ -168,6 +168,7 @@
         <div class="nav-links">
           <a href="#benefits">Benefits</a>
           <a href="#how-it-works">How it works</a>
+          <a href="#leaders">For leaders</a>
           <a href="#compare">Compare</a>
           <a href="#faq">FAQ</a>
         </div>
@@ -202,7 +203,7 @@
 
         <div class="hero-actions">
           <a class="cta-primary" href="https://t.me/auvrixa_ai" target="_blank" rel="noopener noreferrer">
-            Request a demo on Telegram →
+            Follow updates on Telegram →
           </a>
           <a class="cta-secondary" href="mailto:info@auvrixa.ru">
             Email info@auvrixa.ru
@@ -210,40 +211,27 @@
         </div>
       </section>
 
-      <section id="demo" aria-labelledby="demo-title">
-        <p class="section-label">Live demo</p>
-        <h2 class="section-heading" id="demo-title">60 seconds inside the operator workspace</h2>
+      <section id="overview" aria-labelledby="overview-title">
+        <p class="section-label">Safety by design</p>
+        <h2 class="section-heading" id="overview-title">Verification instead of blind chatbot trust</h2>
         <p class="section-desc">
-          A quick walkthrough of one ticket from start to finish: Decision Passport, independent L1–L4 shields, Copy Gate lock, and specialist approval at L5.
+          Typical AI tries to answer at any cost. AUVRIXA verifies every claim against current knowledge base versions, blocks internal-note leaks, and keeps every reply locked until a human approves it.
         </p>
 
-        <div class="video-shell">
-          <div class="video-frame">
-            <!--
-              After uploading the 60-second demo to YouTube (@auvrixa_ai),
-              replace the .video-placeholder block below with:
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/YOUTUBE_VIDEO_ID"
-                title="AUVRIXA Support Operator demo (60 seconds)"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-              </iframe>
-            -->
-            <div class="video-placeholder">
-              <span class="video-badge">YouTube · 60 sec</span>
-              <h3>v0.0.19 walkthrough video coming soon</h3>
-              <p>
-                Recorded on the local demo stand: ticket analysis, exact knowledge base citations, honest stop on missing data, and unlocking the Copy Gate after human review.
-              </p>
-              <a class="video-play-link" href="https://www.youtube.com/@auvrixa_ai" target="_blank" rel="noopener noreferrer">
-                Visit @auvrixa_ai on YouTube →
-              </a>
-            </div>
+        <div class="feature-split">
+          <div class="feature-media">
+            <img src="../assets/safety-compare.jpg" alt="Visual comparison of an unverified chatbot with leak risks versus AUVRIXA verification with citations and Copy Gate lock" width="1200" height="675" loading="eager">
           </div>
-          <div class="video-caption">
-            <span>Recorded with synthetic data on local stand v0.0.19.</span>
-            <span>Want a live walkthrough for your team? <a href="https://t.me/auvrixa_ai" target="_blank" rel="noopener noreferrer">Message us on Telegram</a>.</span>
+          <div class="feature-copy">
+            <h3>Every source, rule, and boundary visible at a glance</h3>
+            <p>
+              Inside each ticket, specialists see the Decision Passport, verification shields, and exact quotes from published docs.
+            </p>
+            <ul class="feature-bullets">
+              <li><strong>Zero guesswork:</strong> when documentation has a gap or conflict, the system stops honestly with NEEDS_REVIEW.</li>
+              <li><strong>Leak prevention:</strong> internal team notes, passwords, and unapproved links are blocked deterministically at L4.</li>
+              <li><strong>Copy Gate (L5):</strong> a draft unlocks for copying only after passing L1–L4 and explicit specialist approval.</li>
+            </ul>
           </div>
         </div>
       </section>
@@ -295,6 +283,14 @@
           Application code — never the LLM — controls stage order. Every draft receives a clear verdict inside the Decision Passport: PASS, NEEDS_REVIEW, NOT_VERIFIED, or BLOCKED.
         </p>
 
+        <div class="visual-banner">
+          <img src="../assets/pipeline-l1-l5.jpg" alt="Diagram of the five AUVRIXA verification layers from incoming ticket through L1–L4 shields and citations to L5 human approval" width="1200" height="675" loading="lazy">
+          <div class="visual-caption">
+            <span>Deterministic pipeline: application code — never the LLM — controls step order and approval gates.</span>
+            <span>Verdicts: PASS · NEEDS_REVIEW · NOT_VERIFIED · BLOCKED</span>
+          </div>
+        </div>
+
         <div class="pipeline-grid">
           <article class="stage-card">
             <span class="stage-code">L1 · STRUCTURE</span>
@@ -325,6 +321,31 @@
             <h3>Copy Gate</h3>
             <p>A specialist accepts, edits, or rejects the draft. Copying unlocks only after PASS and approval.</p>
           </article>
+        </div>
+      </section>
+
+      <section id="leaders" aria-labelledby="leaders-title">
+        <p class="section-label">For leaders &amp; global teams</p>
+        <h2 class="section-heading" id="leaders-title">Quality oversight, reporting, and RU/EN multilingual support</h2>
+        <p class="section-desc">
+          AUVRIXA accelerates frontline agents while giving support leads clear visibility into answer quality, knowledge gaps, and escalations.
+        </p>
+
+        <div class="feature-split reverse">
+          <div class="feature-media">
+            <img src="../assets/data-sovereignty.jpg" alt="Isolated company data vaults, local on-premise server option, and quality analytics dashboard for support leaders" width="1200" height="675" loading="lazy">
+          </div>
+          <div class="feature-copy">
+            <h3>Clear control from a single workspace</h3>
+            <p>
+              Track real quality metrics, spot missing documentation early, and resolve complex escalations yourself in under a minute.
+            </p>
+            <ul class="feature-bullets">
+              <li><strong>Executive reporting &amp; audit:</strong> PASS / NEEDS_REVIEW / BLOCKED rates, full audit trail, and privacy-safe CSV exports.</li>
+              <li><strong>RU/EN multilingual workflow:</strong> native bilingual UI, independent ticket and reply languages, original-language quotes (cross-language drafts stay under human review).</li>
+              <li><strong>Data sovereignty:</strong> database-level tenant isolation (PostgreSQL FORCE RLS) with cloud or local on-premise deployment.</li>
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -453,7 +474,7 @@
 
           <details class="faq-item">
             <summary>What stage is the product at right now?</summary>
-            <p>AUVRIXA Support Operator is at private alpha milestone v0.0.19, tested on synthetic data. A public commercial pilot is not yet live; we are currently running short customer discovery interviews and live local demos with support leads.</p>
+            <p>AUVRIXA Support Operator is at private alpha milestone v0.0.19, tested on synthetic data. A public commercial pilot is not yet live; we are actively refining core workflows, running internal verification, and gathering early feedback.</p>
           </details>
 
           <details class="faq-item">
