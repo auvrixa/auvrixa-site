@@ -1,22 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://auvrixa.ru/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://auvrixa.ru/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://auvrixa.ru/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auvrixa.ru/" />
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://auvrixa.ru/assets/hero-workspace.jpg</image:loc>
+      <image:title>AUVRIXA Support Operator — Паспорт решения L1–L5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://auvrixa.ru/assets/safety-compare.jpg</image:loc>
+      <image:title>Сравнение обычного ИИ-чат-бота и проверки AUVRIXA</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://auvrixa.ru/assets/pipeline-l1-l5.jpg</image:loc>
+      <image:title>Пять уровней проверки ответов AUVRIXA L1–L5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://auvrixa.ru/assets/channels-incidents.jpg</image:loc>
+      <image:title>Telegram, Email Send Gate и массовые инциденты в AUVRIXA</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://auvrixa.ru/assets/transcripts-attachments.jpg</image:loc>
+      <image:title>Защита транскриптов звонков и вложений в AUVRIXA</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://auvrixa.ru/assets/data-sovereignty.jpg</image:loc>
+      <image:title>Изоляция данных FORCE RLS и аналитика для руководителей</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://auvrixa.ru/en/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://auvrixa.ru/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://auvrixa.ru/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auvrixa.ru/" />
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://auvrixa.ru/assets/hero-workspace.jpg</image:loc>
+      <image:title>AUVRIXA Support Operator — Decision Passport L1–L5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://auvrixa.ru/assets/channels-incidents.jpg</image:loc>
+      <image:title>Telegram, Email Human-Triggered Send Gate and Mass Incidents</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://auvrixa.ru/assets/transcripts-attachments.jpg</image:loc>
+      <image:title>Post-call transcripts and safe attachment isolation in AUVRIXA</image:title>
+    </image:image>
   </url>
 </urlset>
