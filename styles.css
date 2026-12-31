@@ -898,6 +898,76 @@ details.faq-item p {
   display: block;
 }
 
+.video-facade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #070D1A;
+  cursor: pointer;
+  display: block;
+  overflow: hidden;
+}
+
+.video-facade img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.28s ease, filter 0.28s ease;
+}
+
+.video-facade:hover img {
+  transform: scale(1.02);
+  filter: brightness(1.08);
+}
+
+.video-play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: rgba(9, 19, 32, 0.82);
+  border: 2px solid var(--brand-cyan);
+  box-shadow: 0 0 28px rgba(0, 224, 255, 0.38);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.video-play-btn svg {
+  width: 28px;
+  height: 28px;
+  margin-left: 4px;
+  fill: #FFFFFF;
+}
+
+.video-facade:hover .video-play-btn {
+  transform: translate(-50%, -50%) scale(1.08);
+  background: rgba(0, 168, 255, 0.28);
+  box-shadow: 0 0 38px rgba(0, 224, 255, 0.58);
+}
+
+.video-duration-pill {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(7, 13, 26, 0.84);
+  border: 1px solid rgba(0, 224, 255, 0.35);
+  color: #E2EEFF;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
 .video-caption {
   display: flex;
   flex-wrap: wrap;
