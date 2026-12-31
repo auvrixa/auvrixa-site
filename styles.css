@@ -844,6 +844,25 @@ details.faq-item p {
   color: var(--brand-cyan);
 }
 
+.channel-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.channel-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: var(--text-soft);
+  transition: color 0.18s ease;
+}
+
+.channel-link:hover .channel-icon {
+  color: var(--brand-cyan);
+}
+
 .channel-handle {
   color: var(--text-muted);
   font-size: 0.79rem;
