@@ -1,10 +1,10 @@
 # AUVRIXA
 
 > AUVRIXA (pronounced "Avriksa" in Russian; standalone international brand name, not an acronym) builds Human-Centered Intelligence platforms for customer and technical support teams across small, midsize, and enterprise organizations.
-> Principle: "From intent to verified execution." / "От намерения — к проверенному результату."
+> Principle: "From intent to verified execution." / "От намерения к проверенному результату."
 
-## Platform Overview — AUVRIXA Support Operator
-AUVRIXA Support Operator is a governed AI workspace for customer and technical support teams—designed as a reliable alternative to unsupervised chatbots.
+## Platform Overview: AUVRIXA Support Operator
+AUVRIXA Support Operator is a governed AI workspace for customer and technical support teams, built as a reliable alternative to unsupervised chatbots.
 - **Channels & Integrations:** Works out of the box with Telegram, Email, a unified web workspace, call transcripts (.txt/.vtt/.srt), and file attachments, with an integration-ready architecture for external CRMs, helpdesk platforms, and corporate messengers (plus one-click copy of approved replies).
 - **4-Stage Verification (L1–L4) & Decision Passport:** Every draft is grounded strictly in active company documentation, validated deterministically for structure (L1), source access and versions (L2), independent semantic accuracy (L3), and security/policy compliance (L4), with exact source citations.
 - **Human-in-the-Loop Governance (L5 Send Gate):** Zero autonomous outreach. Delivery to Telegram/Email and clipboard copy unlock strictly after explicit specialist approval (PASS + L5).
