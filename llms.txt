@@ -1,31 +1,26 @@
 # AUVRIXA
 
-> AUVRIXA (pronounced "Avriksa" in Russian; standalone brand name, not an acronym) builds human-centered AI software for customer support teams of small, midsize, and enterprise companies.
+> AUVRIXA (pronounced "Avriksa" in Russian; standalone international brand name, not an acronym) builds Human-Centered Intelligence platforms for customer and technical support teams across small, midsize, and enterprise organizations.
 > Principle: "From intent to verified execution." / "От намерения — к проверенному результату."
 
-## What AUVRIXA Support Operator Does (Plain Summary)
-AUVRIXA Support Operator is a safe AI assistant for customer support agents—not a blind autonomous chatbot.
-- Works out of the box with Telegram, Email, the web workspace, call transcripts (.txt/.vtt/.srt), and attached logs/screenshots—with an open architecture ready for integration with external CRMs, helpdesks, and messengers (plus 1-click copy into any existing tool).
-- Finds the exact answer strictly inside the company's own published guides and prepares a ready-to-send draft in seconds.
-- Runs 4 automated verification checks (L1 Format, L2 Latest Docs & Citations, L3 Independent Meaning Judge, L4 Leak & Policy Blocker) before showing the draft to an agent.
-- Never sends replies automatically: Copy and Send to Telegram or Email stay locked until a human agent clicks Approve (L5 Human-Triggered Send Gate).
-- Stops honestly with NEEDS_REVIEW whenever documentation is missing or contradictory, and suggests missing help articles via Knowledge Gap Radar.
-- Protects customer privacy: redacts passwords/tokens in logs, strips EXIF from screenshots, never sends raw attachments into AI prompts, enforces database tenant isolation (PostgreSQL FORCE RLS), and supports 100% on-premise deployment (Docker + Ollama) or optional cloud models with hard daily/monthly spend limits.
-
-## Who It Is For
-- Small and midsize businesses (2–15+ support agents) who want new hires to answer accurately from day one without risking chatbot hallucinations.
-- Technical support leads and CTOs who require audit trails (HTML/JSON evidence export), strict privacy, on-premise/self-hosted AI, and predictable budgets.
+## Platform Overview — AUVRIXA Support Operator
+AUVRIXA Support Operator is a governed AI workspace for customer and technical support teams—designed as a reliable alternative to unsupervised chatbots.
+- **Channels & Integrations:** Works out of the box with Telegram, Email, a unified web workspace, call transcripts (.txt/.vtt/.srt), and file attachments, with an integration-ready architecture for external CRMs, helpdesk platforms, and corporate messengers (plus one-click copy of approved replies).
+- **4-Stage Verification (L1–L4) & Decision Passport:** Every draft is grounded strictly in active company documentation, validated deterministically for structure (L1), source access and versions (L2), independent semantic accuracy (L3), and security/policy compliance (L4), with exact source citations.
+- **Human-in-the-Loop Governance (L5 Send Gate):** Zero autonomous outreach. Delivery to Telegram/Email and clipboard copy unlock strictly after explicit specialist approval (PASS + L5).
+- **Transparent Escalation & Knowledge Governance:** Flags incomplete or conflicting policies with NEEDS_REVIEW, surfaces missing guides via Knowledge Gap Radar, and detects policy conflicts.
+- **Security & Deployment Sovereignty:** Redacts credentials/tokens in logs, strips EXIF from screenshots, keeps raw files out of AI prompts with SHA-256 verification, isolates tenants via PostgreSQL FORCE RLS, enforces hard daily/monthly spend caps, and deploys in the cloud or 100% on-premise (Docker + Ollama).
 
 ## Current Stage (Honest Status)
 - Version: Private Alpha v0.0.22 (demonstrated locally on synthetic data).
 - Bilingual interface: Russian (https://auvrixa.ru/) and English (https://auvrixa.ru/en/).
 - No "0% errors" claims; commercial SaaS pilot is not yet launched.
 
-## 60-Second Product Demo (v0.0.22)
+## 60-Second Platform Overview (v0.0.22)
 - Russian walkthrough: https://auvrixa.ru/#demo (YouTube: https://youtu.be/KzfEU8QmB1Q)
 - English walkthrough: https://auvrixa.ru/en/#demo (YouTube: https://youtu.be/-Mlet5tIMYE)
 
-## Official Pages & Contact
+## Official Channels & Contact
 - Website (RU): https://auvrixa.ru/
 - Website (EN): https://auvrixa.ru/en/
 - Email: info@auvrixa.ru
