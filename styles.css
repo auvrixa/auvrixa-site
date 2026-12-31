@@ -855,12 +855,12 @@ details.faq-item p {
   width: 18px;
   height: 18px;
   flex-shrink: 0;
-  color: var(--text-soft);
-  transition: color 0.18s ease;
+  transition: transform 0.18s ease, filter 0.18s ease;
 }
 
 .channel-link:hover .channel-icon {
-  color: var(--brand-cyan);
+  transform: scale(1.08);
+  filter: brightness(1.08);
 }
 
 .channel-handle {
